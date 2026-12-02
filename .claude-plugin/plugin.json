@@ -1,0 +1,19 @@
+{
+  "name": "sureday",
+  "author": {
+    "name": "SureDay Works",
+    "url": "https://suredayworks.com"
+  },
+  "homepage": "https://suredayworks.com",
+  "version": "0.2.2",
+  "license": "MIT",
+  "description": "Get a task brief, search task titles and open tasks in the SureDay Desk department you select when connecting.",
+  "keywords": [
+    "sureday",
+    "tasks",
+    "workspace",
+    "department"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://suredayworks.com/privacy/"
+}
