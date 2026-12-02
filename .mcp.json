@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sureday": {
+      "type": "http",
+      "url": "https://suredaydesk.com/account/mcp",
+      "oauth": {
+        "clientId": "sureday-claude"
+      }
+    }
+  }
+}
